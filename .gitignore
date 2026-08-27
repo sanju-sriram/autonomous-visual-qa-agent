@@ -1,0 +1,17 @@
+﻿# Python virtual environment
+venv/
+.venv/
+
+# Python bytecode & cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environment configuration
+.env
+
+# OS-specific hidden files
+.DS_Store
+Thumbs.db
